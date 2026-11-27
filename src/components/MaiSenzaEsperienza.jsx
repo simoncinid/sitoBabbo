@@ -4,34 +4,34 @@ import styles from './MaiSenzaEsperienza.module.css';
 
 const cases = [
   {
-    title: 'Lastrico solare',
-    problem: 'Infiltrazioni evidenti',
-    solution: 'Ciclo liquido senza demolire',
-    result: 'Superficie protetta e pedonabile',
-    time: '4 giorni',
+    title: 'Fissaggio ringhiera',
+    problem: 'Piastra e bulloni esposti',
+    solution: 'Osservazione del punto critico',
+    result: 'Capire prima di impermeabilizzare',
+    time: 'Dettaglio 01',
     slug: 'use-case-lastrico-solare-senza-demolire',
-    image: '/assets/generated/lastrico-solare-fibrogum.png',
-    alt: 'Lastrico solare impermeabilizzato con Fibro-gum',
+    image: '/assets/osservazione/fissaggio-ringhiera.jpg',
+    alt: 'Fissaggio della ringhiera al pavimento con punto critico cerchiato e numerato',
   },
   {
-    title: 'Lamiere coibentate',
-    problem: 'Usura e punti scoperti',
-    solution: 'Membrana impermeabilizzante fibrata',
-    result: 'Copertura rinnovata e resistente',
-    time: '2 giorni',
+    title: 'Soglie e raccordi',
+    problem: 'Giunto soglia-parete a rischio',
+    solution: 'Lettura del dettaglio costruttivo',
+    result: 'Individuare da dove può entrare acqua',
+    time: 'Dettaglio 02',
     slug: 'use-case-lamiere-coibentate-protette',
-    image: '/assets/generated/lamiere-coibentate-fibrogum.png',
-    alt: 'Copertura in lamiere coibentate protetta con Fibro-gum',
+    image: '/assets/osservazione/soglia-raccordo.jpg',
+    alt: 'Soglia della porta e raccordo a parete con punto critico cerchiato e numerato',
   },
   {
-    title: 'Guaine bituminose',
-    problem: 'Superficie vecchia e coccodrillata',
-    solution: 'Sistema liquido termoriflettente',
-    result: 'Niente demolizioni, nuova protezione',
-    time: '5 giorni',
+    title: 'Guaina bituminosa',
+    problem: 'Bolle, sormonti e risvolti',
+    solution: 'Checklist visiva della membrana',
+    result: 'Osservare ogni elemento in sicurezza',
+    time: 'Dettaglio 03',
     slug: 'use-case-guaina-bituminosa-rinnovata',
-    image: '/assets/generated/guaina-rinnovata-fibrogum.png',
-    alt: 'Guaina bituminosa rinnovata con membrana bianca Fibro-gum',
+    image: '/assets/osservazione/guaina-punti-critici.jpg',
+    alt: 'Copertura con guaina bituminosa e punti critici cerchiati e numerati',
   },
 ];
 
@@ -39,15 +39,15 @@ const MaiSenzaEsperienza = () => (
   <section className={styles.section} id="mai-senza-esperienza">
     <div className="site-container">
       <header className={styles.header}>
-        <p className={styles.eyebrow}>03 · Il prodotto giusto</p>
-        <h2 className="section-heading">Ogni supporto chiede<br />la sua soluzione.</h2>
+        <p className={styles.eyebrow}>03 · Casi reali</p>
+        <h2 className="section-heading">Fotografie di cantiere,<br />non immagini decorative.</h2>
         <p>
-          Non serve il prodotto più costoso. Serve quello compatibile con il supporto,
-          il risultato che vuoi e il modo in cui lavorerai.
+          Terrazzi, coperture, ringhiere e soglie: i punti critici cerchiati e numerati
+          sono la prova del metodo. Niente secchi in primo piano, niente operai generici.
         </p>
       </header>
 
-      <div className={styles.grid}>
+      <div className={styles.grid} id="casi-reali-foto">
         {cases.map((item, index) => (
           <Link className={styles.card} to={`/novita/${item.slug}`} key={item.title}>
             <div className={styles.caseImage}>
@@ -55,13 +55,13 @@ const MaiSenzaEsperienza = () => (
             </div>
             <div className={styles.cardBody}>
               <div className={styles.cardTopline}>
-                <span>Use case 0{index + 1}</span>
+                <span>Caso 0{index + 1}</span>
                 <span>{item.time}</span>
               </div>
               <h3>{item.title}</h3>
               <dl>
                 <div><dt>Partenza</dt><dd>{item.problem}</dd></div>
-                <div><dt>Sistema</dt><dd>{item.solution}</dd></div>
+                <div><dt>Metodo</dt><dd>{item.solution}</dd></div>
                 <div><dt>Risultato</dt><dd>{item.result}</dd></div>
               </dl>
               <span className={styles.readCase}>

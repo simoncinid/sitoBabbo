@@ -5,9 +5,9 @@ const NAV_HEIGHT = 96;
 const DESKTOP_MIN_WIDTH = 834;
 
 const mauroImages = [
-  { src: '/assets/mauro/mauro2.png', alt: 'Mauro Simoncini nel magazzino Fibro-gum' },
-  { src: '/assets/mauro/newPhoto.jpg', alt: 'Mauro Simoncini con un secchio Fibro-gum' },
+  { src: '/assets/osservazione/mauro-ritratto.jpg', alt: 'Mauro Simoncini, autore di Mai Senza Metodo' },
   { src: '/assets/mauro/mauro1.png', alt: 'Mauro Simoncini controlla una copertura con un tablet' },
+  { src: '/assets/mauro/mauro2.png', alt: 'Mauro Simoncini nel contesto professionale' },
 ];
 
 const About = () => {
@@ -95,35 +95,34 @@ const About = () => {
 
       <div className={styles.content}>
         <p className={styles.eyebrow}>Mauro Simoncini</p>
-        <h2 className="section-heading">La competenza che rende semplice il lavoro.</h2>
+        <h2 className="section-heading">Capire prima di intervenire.</h2>
         <p className={styles.lead}>
-          Non applico direttamente i prodotti. Ti aiuto a capire come funzionano,
-          quando usarli e quale sistema scegliere.
+          Non parto dal prodotto. Parto dall’osservazione: ti aiuto a
+          riconoscere i punti critici prima di scegliere.
         </p>
         <div className={styles.body}>
           <p>
-            Da oltre 15 anni affianco rivendite, progettisti, imprese e privati nel mondo
-            dell’impermeabilizzazione. Ho contribuito allo sviluppo tecnico e commerciale
-            di sistemi oggi molto conosciuti.
+            Oltre 20 anni di esperienza nelle impermeabilizzazioni. Affianco
+            privati, imprese, amministratori e progettisti con un metodo indipendente.
           </p>
           <p>
-            Il mio obiettivo è concreto: farti risparmiare errori, tempo e denaro,
-            dandoti risposte comprensibili prima di iniziare.
+            Il mio obiettivo è concreto: farti osservare, capire
+            e solo dopo decidere.
           </p>
         </div>
         <div className={styles.stats} aria-label="Esperienza professionale">
-          <div><strong>15+</strong><span>anni di esperienza</span></div>
+          <div><strong>20+</strong><span>anni di esperienza</span></div>
           <div><strong>1:1</strong><span>supporto diretto</span></div>
-          <div><strong>0</strong><span>soluzioni improvvisate</span></div>
+          <div><strong>0</strong><span>interventi a caso</span></div>
         </div>
         <div className={styles.actions}>
           <a
             className="button-primary"
-            href="https://wa.me/393938657606?text=Ciao Mauro! Ho un dubbio sul mio progetto."
+            href="https://wa.me/393938657606?text=Ciao Mauro! Vorrei capire cosa osservare sul mio terrazzo."
             target="_blank"
             rel="noreferrer"
           >
-            Raccontami il tuo progetto
+            Raccontami cosa vedi
           </a>
           <a
             className="button-on-dark"

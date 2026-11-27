@@ -91,8 +91,9 @@ const Consulenza = () => {
         <div className={styles.headerSection}>
           <h2 className={styles.sectionTitle}>Richiedi Consulenza Gratuita</h2>
           <p className={styles.sectionDescription}>
-            Ogni problema di impermeabilizzazione è unico. Ricevi una consulenza personalizzata 
-            e non commettere errori costosi. Ti ricontatterò entro 24 ore.
+            Prima di impermeabilizzare, osserva. Raccontami cosa vedi sulla copertura:
+            ti aiuto a capire il problema prima di scegliere prodotto o intervento.
+            Ti ricontatterò entro 24 ore.
           </p>
         </div>
 
@@ -198,7 +199,7 @@ const Consulenza = () => {
                 value={formData.descrizione}
                 onChange={handleChange}
                 rows="5"
-                placeholder="Descrivi il tuo problema: dove si trova, da quanto tempo, che tipo di infiltrazioni, interventi già tentati, ecc."
+                placeholder="Descrivi cosa osservi: terrazzo o guaina, fissaggi, fughe, soglie, scarichi, ristagni, da quanto tempo e interventi già tentati."
                 required
               ></textarea>
             </div>

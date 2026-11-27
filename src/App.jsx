@@ -10,6 +10,7 @@ import MaiSenzaEsperienza from './components/MaiSenzaEsperienza';
 import FAQ from './components/FAQ';
 import MetodoManual from './components/MetodoManual';
 import Consulenza from './components/Consulenza';
+import Professionisti from './components/Professionisti';
 import Footer from './components/Footer';
 import SEOHead from './components/SEOHead';
 import Novita from './components/Novita';
@@ -50,6 +51,7 @@ function HomePage() {
         <MetodoManual />
         <FAQ />
         <Consulenza />
+        <Professionisti />
       </main>
       <Footer />
     </>

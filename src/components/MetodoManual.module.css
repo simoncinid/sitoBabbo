@@ -17,7 +17,7 @@
 .details { margin-top: 20px; font-size: 14px; color: #526258; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .actions svg { flex-shrink: 0; }
-.actions .mobileBrowse { display: none; }
+.actions a { display: inline-flex; align-items: center; gap: 8px; }
 
 .cover {
   display: block;
@@ -73,12 +73,6 @@
 .headerPdfLink { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 44px; padding: 0 16px; border: 1px solid var(--green); border-radius: var(--radius-pill); color: var(--green); font-size: 14px; white-space: nowrap; }
 .headerPdfLink:hover { background: var(--green-mist); }
 .headerPdfLink:active { transform: scale(0.97); }
-
-@media (max-width: 833px) {
-  .actions .desktopBrowse { display: none; }
-  .actions .mobileBrowse { display: inline-flex; }
-  .readerWrap { display: none; }
-}
 
 @media (max-width: 900px) {
   .intro { grid-template-columns: 1fr; gap: 32px; }

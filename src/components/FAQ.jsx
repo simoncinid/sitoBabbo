@@ -3,24 +3,24 @@ import styles from './FAQ.module.css';
 
 const questions = [
   {
-    question: 'Posso impermeabilizzare una guaina ardesiata?',
-    answer: 'Sì. Con un sistema compatibile è possibile intervenire sulla guaina esistente, dopo averne verificato stato, aderenza e preparazione.',
+    question: 'Da dove può entrare acqua in un terrazzo?',
+    answer: 'Spesso da fissaggi delle ringhiere, fughe deteriorate, soglie, giunti e raccordi con lo scarico. Prima di impermeabilizzare, osserva questi punti critici.',
   },
   {
-    question: 'Quanto dura un’impermeabilizzazione liquida ben fatta?',
-    answer: 'Può superare i 10 anni. La durata dipende da prodotto, preparazione, spessore applicato, esposizione e manutenzione periodica.',
+    question: 'Cosa controllare su una guaina bituminosa?',
+    answer: 'Sormonti della membrana, rigonfiamenti, risvolti verticali, fessure visibili, scarichi e ristagni. Osserva ogni elemento in condizioni di sicurezza.',
   },
   {
-    question: 'Membrana liquida o guaina prefabbricata?',
-    answer: 'La membrana liquida crea un film continuo senza giunti e si applica senza fiamme. La scelta corretta dipende però dal supporto e dal risultato richiesto.',
+    question: 'Posso impermeabilizzare senza togliere le piastrelle?',
+    answer: 'In alcuni casi sì, ma solo dopo aver compreso il problema. Il controllo visivo non sostituisce una diagnosi tecnica: serve a non intervenire alla cieca.',
   },
   {
-    question: 'Posso fare il lavoro da solo?',
-    answer: 'Molti interventi sono alla portata di un privato preparato. Prima bisogna valutare supporto, dettagli critici, sicurezza e ciclo completo.',
+    question: 'Quando le fughe diventano un punto critico?',
+    answer: 'Quando sono mancanti, crepate o scure per umidità. L’acqua può infiltrarsi sotto la pavimentazione e raggiungere lo strato impermeabile o la struttura.',
   },
   {
-    question: 'Ogni quanto va controllata la superficie?',
-    answer: 'In media ogni tre anni, e sempre dopo eventi atmosferici importanti. Un controllo visivo periodico permette di intervenire prima del danno.',
+    question: 'Cosa controllare prima di acquistare un impermeabilizzante?',
+    answer: 'Supporto, punti critici, ristagni e dettaglio costruttivo. Il prodotto giusto viene dopo l’osservazione: prima capisci, poi scegli.',
   },
 ];
 
@@ -32,7 +32,7 @@ const FAQ = () => {
       <div className="site-container">
         <header className={styles.header}>
           <p className="eyebrow">Domande frequenti</p>
-          <h2 className="section-heading">Risposte chiare.<br />Prima di iniziare.</h2>
+          <h2 className="section-heading">Risposte chiare.<br />Prima di intervenire.</h2>
         </header>
         <div className={styles.layout}>
           <div className={styles.list}>
@@ -54,11 +54,11 @@ const FAQ = () => {
           </div>
           <aside className={styles.aside}>
             <span>Non trovi il tuo dubbio?</span>
-            <h3>Ogni caso parte da una domanda.</h3>
-            <p>Mandami due righe e, se puoi, una foto della superficie.</p>
+            <h3>Ogni caso parte da un’osservazione.</h3>
+            <p>Mandami due righe e, se puoi, una foto dei punti critici.</p>
             <a
               className="button-primary"
-              href="https://wa.me/393938657606?text=Ciao Mauro! Ho una domanda sulla mia impermeabilizzazione."
+              href="https://wa.me/393938657606?text=Ciao Mauro! Ho una domanda su cosa osservare sulla mia copertura."
               target="_blank"
               rel="noreferrer"
             >

@@ -5,12 +5,13 @@ import styles from './Navbar.module.css';
 import LanguageSwitcher from './LanguageSwitcher';
 
 const homeLinks = [
-  { id: 'about', label: 'Mauro' },
-  { id: 'mai-senza-consigli', label: 'Conoscenza' },
-  { id: 'mai-senza-manutenzione', label: 'Cura' },
-  { id: 'mai-senza-esperienza', label: 'Soluzioni' },
-  { id: 'manuale', label: 'Il manuale' },
+  { id: 'about', label: 'Chi sono' },
+  { id: 'mai-senza-consigli', label: 'Il Metodo' },
+  { id: 'mai-senza-manutenzione', label: 'Osservare' },
+  { id: 'mai-senza-esperienza', label: 'Casi reali' },
+  { id: 'manuale', label: 'Il libro' },
   { id: 'faq', label: 'FAQ' },
+  { id: 'professionisti', label: 'Professionisti' },
 ];
 
 const Navbar = () => {
@@ -58,7 +59,7 @@ const Navbar = () => {
     <>
       <nav className={styles.globalNav} aria-label="Navigazione principale">
         <div className={styles.navInner}>
-          <RouterLink to="/" className={styles.brand} aria-label="Mai Senza, home">
+          <RouterLink to="/" className={styles.brand} aria-label="Mai Senza Metodo, home">
             <img
               className={styles.brandMark}
               src="/assets/brand/mai-senza-mark.webp"
@@ -71,20 +72,24 @@ const Navbar = () => {
 
           <div className={styles.desktopLinks}>
             {homeLinks.map((item) => renderLink(item))}
-            <RouterLink to="/novita" className={`${styles.navLink} ${styles.navLinkFeatured}`}>
-              Articoli
-            </RouterLink>
           </div>
 
-          <a
-            className={styles.navCta}
-            href="https://wa.me/393938657606?text=Ciao Mauro! Vorrei una consulenza sull'impermeabilizzazione."
-            target="_blank"
-            rel="noreferrer"
-          >
-            Parliamone
-          </a>
-          <LanguageSwitcher />
+          <div className={styles.navEnd}>
+            <div className={styles.navActions}>
+              <RouterLink to="/novita" className={`${styles.navLink} ${styles.navLinkFeatured}`}>
+                Articoli
+              </RouterLink>
+              <a
+                className={styles.navCta}
+                href="https://wa.me/393938657606?text=Ciao Mauro! Vorrei una consulenza sul metodo di osservazione."
+                target="_blank"
+                rel="noreferrer"
+              >
+                Consulenza
+              </a>
+            </div>
+            <LanguageSwitcher />
+          </div>
 
           <button
             className={`${styles.menuButton} ${open ? styles.menuOpen : ''}`}
@@ -101,8 +106,14 @@ const Navbar = () => {
 
       <div className={styles.subNav}>
         <div className={styles.subNavInner}>
-          <span>Impermeabilizzare, senza improvvisare.</span>
-          <RouterLink to="/#consulenza">Consulenza gratuita <span aria-hidden="true">›</span></RouterLink>
+          <span>Prima di impermeabilizzare, osserva.</span>
+          <a
+            href="https://www.amazon.it/dp/B0HQPGQXMF"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Guida ebook <span aria-hidden="true">›</span>
+          </a>
         </div>
       </div>
 
@@ -123,7 +134,7 @@ const Navbar = () => {
         </div>
         <a
           className="button-primary"
-          href="https://wa.me/393938657606?text=Ciao Mauro! Vorrei una consulenza sull'impermeabilizzazione."
+          href="https://wa.me/393938657606?text=Ciao Mauro! Vorrei una consulenza sul metodo di osservazione."
           target="_blank"
           rel="noreferrer"
         >

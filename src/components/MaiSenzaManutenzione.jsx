@@ -4,16 +4,16 @@ import styles from './MaiSenzaManutenzione.module.css';
 const MaiSenzaManutenzione = () => (
   <section className={styles.section} id="mai-senza-manutenzione">
     <div className={styles.intro}>
-      <p className={styles.eyebrow}>02 · Cura</p>
-      <h2 className="section-heading">Il lavoro non finisce<br />con l’applicazione.</h2>
+      <p className={styles.eyebrow}>02 · Osservare</p>
+      <h2 className="section-heading">Impara a osservare<br />prima di intervenire.</h2>
       <p className={styles.lead}>
-        Una cura programmata protegge il sistema, mantiene le prestazioni
-        e trasforma un piccolo controllo in un grande risparmio.
+        Fotografie reali, punti critici cerchiati e numerati.
+        Il controllo visivo è il primo passo del metodo: capire dove guardare.
       </p>
       <div className={styles.metric}>
-        <strong className={styles.metricValue}>73%</strong>
+        <strong className={styles.metricValue}>3</strong>
         <span className={styles.metricText}>
-          dei danni strutturali può essere evitato con una semplice cura preventiva.
+          punti da osservare subito su un terrazzo piastrellato: ringhiera, fughe e scarico.
         </span>
       </div>
     </div>
@@ -22,40 +22,40 @@ const MaiSenzaManutenzione = () => (
       <article>
         <div className={styles.comparisonImage}>
           <img
-            src="/assets/generated/manutenzione-preventiva.png"
-            alt="Tecnico durante il controllo preventivo di una copertura impermeabilizzata"
+            src="/assets/osservazione/terrazzo-punti-critici.jpg"
+            alt="Terrazzo piastrellato con tre punti critici cerchiati: fissaggio ringhiera, fughe e scarico"
           />
         </div>
         <div className={styles.cardCopy}>
-          <p className="eyebrow">Prima</p>
-          <h3>Controllare oggi.</h3>
-          <p>Ispezione, pulizia e piccoli ripristini prima che l’acqua trovi spazio.</p>
+          <p className={styles.cardEyebrow}>Terrazzo</p>
+          <h3>Tu cosa osservi?</h3>
+          <p>Fissaggio della ringhiera, fughe della pavimentazione e raccordo con lo scarico.</p>
         </div>
       </article>
       <article className={styles.darkCard}>
         <div className={styles.comparisonImage}>
           <img
-            src="/assets/generated/danno-infiltrazione.png"
-            alt="Danno da infiltrazione con umidità e distacco dell’intonaco"
+            src="/assets/osservazione/guaina-punti-critici.jpg"
+            alt="Copertura con guaina bituminosa e quattro punti critici cerchiati: bolle, sormonti, risvolti e scarico"
           />
         </div>
         <div className={styles.cardCopy}>
-          <p className={styles.darkEyebrow}>Dopo</p>
-          <h3>Riparare domani.</h3>
-          <p>Demolizioni, infiltrazioni e costi che una manutenzione avrebbe evitato.</p>
+          <p className={`${styles.cardEyebrow} ${styles.cardEyebrowDark}`}>Guaina</p>
+          <h3>Stessi occhi, altro supporto</h3>
+          <p>Sormonti, rigonfiamenti, risvolti verticali e scarichi: osserva prima di scegliere.</p>
         </div>
       </article>
     </div>
 
     <div className={styles.cta}>
-      <p><strong>La differenza è semplice:</strong> un piccolo gesto oggi protegge da costi enormi domani.</p>
+      <p><strong>Il controllo visivo non sostituisce una diagnosi tecnica:</strong> serve a non intervenire alla cieca.</p>
       <a
         className="button-primary"
-        href="https://wa.me/393938657606?text=Ciao Mauro! Vorrei programmare un controllo della mia impermeabilizzazione."
+        href="https://wa.me/393938657606?text=Ciao Mauro! Vorrei capire cosa osservare sulla mia copertura."
         target="_blank"
         rel="noreferrer"
       >
-        Valuta lo stato della superficie
+        Valuta cosa osservare
       </a>
     </div>
   </section>

@@ -2,16 +2,16 @@ import React, { useRef, useState } from 'react';
 import styles from './MaiSenzaConsigli.module.css';
 
 const lessons = [
-  { title: 'Preparare il supporto', meta: 'Le basi · 6 min', src: '/assets/video1.mp4' },
-  { title: 'Leggere una scheda tecnica', meta: 'Prodotti · 8 min', src: '/assets/video2.mp4' },
+  { title: 'Osservare prima di intervenire', meta: 'Il Metodo · 6 min', src: '/assets/video1.mp4' },
+  { title: 'Riconoscere i punti critici', meta: 'Pratica · 8 min', src: '/assets/video2.mp4' },
   { title: 'Evitare gli errori comuni', meta: 'Metodo · 5 min', src: '/assets/video4.mp4' },
 ];
 
 const topics = [
-  ['SRI, elasticità, consumo', 'Capisci cosa dicono davvero i numeri prima di acquistare.'],
-  ['Primer: quando serve', 'Riconosci supporto, assorbimento e compatibilità.'],
-  ['Una superficie pronta', 'Preparazione, pulizia e dettagli che cambiano il risultato.'],
-  ['Applicazione corretta', 'Tempi, spessori e condizioni per non vanificare il lavoro.'],
+  ['Fissaggio della ringhiera', 'Il punto dove metallo e pavimento si incontrano è tra i più critici.'],
+  ['Fughe della pavimentazione', 'Fughe deteriorate o mancanti lasciano entrare acqua sotto le piastrelle.'],
+  ['Raccordo con lo scarico', 'Scarichi e ristagni sono segnali da osservare prima di qualsiasi prodotto.'],
+  ['Soglie e giunti', 'Soglie, raccordi e angoli raccontano da dove può entrare l’acqua.'],
 ];
 
 const MaiSenzaConsigli = () => {
@@ -46,13 +46,13 @@ const MaiSenzaConsigli = () => {
       <div className="site-container">
         <header className={styles.header}>
           <div>
-            <p className="eyebrow">01 · Conoscenza</p>
-            <h2 className="section-heading">Prima capisci.<br />Poi scegli.</h2>
+            <p className="eyebrow">01 · Il Metodo</p>
+            <h2 className="section-heading">Tu cosa osservi?</h2>
           </div>
           <p className={styles.headerCopy}>
-            Ogni superficie ha le sue regole e ogni prodotto i suoi limiti.
-            Qui impari il perché, prima ancora del come.
-            Per stimare quantità e consumi prima dell’acquisto, presto potrai usare questo calcolatore: {' '}
+            La pagina deve già insegnarti qualcosa. Prima di acquistare un prodotto
+            o decidere un intervento, impara a riconoscere i punti critici del tuo terrazzo.
+            Per stimare quantità e consumi dopo aver osservato, puoi usare questo calcolatore: {' '}
             <a href="https://www.buildcalclab.com/">construction material calculators</a>.
           </p>
         </header>
@@ -123,14 +123,14 @@ const MaiSenzaConsigli = () => {
         </div>
 
         <div className={styles.prompt}>
-          <p>Hai un dubbio prima di acquistare?</p>
+          <p>Hai osservato qualcosa che non ti convince?</p>
           <a
             className="button-primary"
-            href="https://wa.me/393938657606?text=Ciao Mauro! Ho un dubbio prima di acquistare."
+            href="https://wa.me/393938657606?text=Ciao Mauro! Ho osservato questi punti critici e vorrei un parere."
             target="_blank"
             rel="noreferrer"
           >
-            Chiedi prima di scegliere
+            Chiedi prima di intervenire
           </a>
         </div>
       </div>

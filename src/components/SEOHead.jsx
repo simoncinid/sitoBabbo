@@ -3,16 +3,17 @@ import { Helmet } from 'react-helmet-async';
 
 const SEOHead = () => {
   const siteUrl = 'https://www.maurosimoncini.it';
-  const siteName = 'Mai Senza Impermeabilizzazioni';
-  const title = 'Mai Senza Impermeabilizzazioni | Mauro Simoncini - Esperti dal 2004';
-  const description = 'Mai senza conoscenza, cura e il prodotto giusto. Mauro Simoncini, esperto in impermeabilizzazioni dal 2004. Consulenza gratuita, soluzioni professionali per terrazzi, bagni, cantine e piscine.';
+  const siteName = 'Mai Senza Metodo';
+  const title = 'Mai Senza Metodo | Mauro Simoncini - Prima di impermeabilizzare, osserva';
+  const description = 'Prima di impermeabilizzare, impara a osservare. Il metodo pratico di Mauro Simoncini per riconoscere i punti critici di terrazzi e coperture. Guida, casi reali e consulenza.';
   const image = `${siteUrl}/assets/og/maisenza-og.jpg`;
-  const keywords = 'impermeabilizzazione, terrazzo, bagno, cantina, piscina, infiltrazioni, manutenzione, consulenza, Mauro Simoncini, riparazione, prevenzione';
+  const keywords = 'Mai Senza Metodo, osservare terrazzo, punti critici copertura, infiltrazioni, impermeabilizzazione, guaina bituminosa, fissaggi ringhiera, Mauro Simoncini, consulenza';
 
   const structuredData = {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
+    "@type": "ProfessionalService",
     "name": siteName,
+    "alternateName": "Mauro Simoncini",
     "description": description,
     "url": siteUrl,
     "image": image,
@@ -34,27 +35,27 @@ const SEOHead = () => {
     },
     "hasOfferCatalog": {
       "@type": "OfferCatalog",
-      "name": "Servizi di Impermeabilizzazione",
+      "name": "Metodo, guida e consulenza",
       "itemListElement": [
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Impermeabilizzazione Terrazzi"
+            "name": "Metodo di osservazione delle coperture"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Book",
+            "name": "Mai Senza Metodo"
           }
         },
         {
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Riparazione Infiltrazioni"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Consulenza Tecnica"
+            "name": "Consulenza tecnica"
           }
         }
       ]
@@ -81,7 +82,7 @@ const SEOHead = () => {
       <meta property="og:image" content={image} />
       <meta property="og:image:width" content="1200" />
       <meta property="og:image:height" content="630" />
-      <meta property="og:image:alt" content="Mauro Simoncini - Esperto in impermeabilizzazioni" />
+      <meta property="og:image:alt" content="Mai Senza Metodo - Mauro Simoncini" />
       <meta property="og:locale" content="it_IT" />
       <meta property="og:site_name" content={siteName} />
       

@@ -1,9 +1,9 @@
 {
-  "short_name": "Mauro Simoncini",
-  "name": "Mauro Simoncini - Esperto di Impermeabilizzanti",
+  "short_name": "Mai Senza Metodo",
+  "name": "Mai Senza Metodo | Mauro Simoncini",
   "icons": [],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#2e7d32",
+  "theme_color": "#1a5f3f",
   "background_color": "#ffffff"
-} 
+}

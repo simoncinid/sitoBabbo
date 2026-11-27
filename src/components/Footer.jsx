@@ -16,13 +16,13 @@ const Footer = () => (
             height="52"
           />
           <div>
-            <strong>Mai Senza</strong>
-            <p>Prodotti e consigli per impermeabilizzare al top.</p>
+            <strong>Mai Senza Metodo</strong>
+            <p>Prima di impermeabilizzare, osserva.</p>
           </div>
         </div>
         <a
           className="button-primary"
-          href="https://wa.me/393938657606?text=Ciao Mauro! Vorrei parlarti del mio progetto."
+          href="https://wa.me/393938657606?text=Ciao Mauro! Vorrei parlarti di cosa osservare sulla mia copertura."
           target="_blank"
           rel="noreferrer"
         >
@@ -39,6 +39,7 @@ const Footer = () => (
         </div>
         <div>
           <h3>Segui Mauro</h3>
+          <a href="https://www.instagram.com/simoncinimauro/" target="_blank" rel="noreferrer">Instagram</a>
           <a href="https://www.tiktok.com/@simoncinimauro" target="_blank" rel="noreferrer">TikTok</a>
           <a href="https://www.facebook.com/share/19bi5aQMxz/" target="_blank" rel="noreferrer">Facebook</a>
           <a href="https://www.linkedin.com/in/mauro-simoncini-04303b3a/" target="_blank" rel="noreferrer">LinkedIn</a>
@@ -47,6 +48,7 @@ const Footer = () => (
           <h3>Informazioni</h3>
           <Link to="/novita">Articoli</Link>
           <Link to="/#manuale">Mai Senza Metodo</Link>
+          <Link to="/#professionisti">Professionisti</Link>
           <Link to="/privacy">Privacy Policy</Link>
           <Link to="/termini">Termini di servizio</Link>
           <CookieSettings />

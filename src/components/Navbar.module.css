@@ -10,11 +10,16 @@
 
 .navInner,
 .subNavInner {
-  width: min(calc(100% - 48px), 1080px);
+  width: min(calc(100% - 48px), 1280px);
   height: 100%;
   margin-inline: auto;
   display: flex;
   align-items: center;
+}
+
+.navInner {
+  justify-content: space-between;
+  gap: clamp(28px, 4vw, 64px);
 }
 
 .brand {
@@ -40,11 +45,25 @@
 }
 
 .desktopLinks {
-  flex: 1;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(10px, 1.7vw, 24px);
+  flex: 1 1 auto;
+  min-width: 0;
+  gap: clamp(14px, 1.6vw, 22px);
+}
+
+.navEnd {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: 10px;
+}
+
+.navActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
 .navLink {
@@ -124,11 +143,12 @@
   }
 
   .desktopLinks,
-  .navCta {
+  .navActions {
     display: none;
   }
 
   .navInner {
+    gap: 0;
     justify-content: space-between;
   }
 

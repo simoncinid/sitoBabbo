@@ -5,9 +5,9 @@
 
 .header {
   display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
-  align-items: end;
-  gap: 48px;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 18px;
   margin-bottom: 56px;
 }
 
@@ -16,7 +16,7 @@
 }
 
 .headerCopy {
-  max-width: 480px;
+  max-width: 720px;
   color: var(--muted);
   font-size: 19px;
 }
